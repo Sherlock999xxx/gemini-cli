@@ -1381,7 +1381,7 @@ dependencies = [
  "object_store",
  "parking_lot",
  "pin-project-lite",
- "rand 0.8.5",
+ "rand 0.8.6",
  "sqlparser",
  "tempfile",
  "tokio",
@@ -1434,7 +1434,7 @@ dependencies = [
  "log",
  "object_store",
  "parking_lot",
- "rand 0.8.5",
+ "rand 0.8.6",
  "tempfile",
  "url",
 ]
@@ -1548,7 +1548,7 @@ dependencies = [
  "md-5",
  "paste",
  "petgraph",
- "rand 0.8.5",
+ "rand 0.8.6",
  "regex",
  "sha2",
  "unicode-segmentation",
@@ -1581,7 +1581,7 @@ dependencies = [
  "once_cell",
  "parking_lot",
  "pin-project-lite",
- "rand 0.8.5",
+ "rand 0.8.6",
  "tokio",
 ]
 
@@ -2878,7 +2878,7 @@ dependencies = [
  "pin-project",
  "prost",
  "prost-build",
- "rand 0.8.5",
+ "rand 0.8.6",
  "roaring",
  "serde",
  "serde_json",
@@ -2905,7 +2905,7 @@ dependencies = [
  "getrandom 0.2.15",
  "half",
  "num-traits",
- "rand 0.8.5",
+ "rand 0.8.6",
  "serde",
 ]
 
@@ -2934,7 +2934,7 @@ dependencies = [
  "object_store",
  "pin-project",
  "prost",
- "rand 0.8.5",
+ "rand 0.8.6",
  "roaring",
  "serde_json",
  "snafu",
@@ -2982,7 +2982,7 @@ dependencies = [
  "chrono",
  "futures",
  "hex",
- "rand 0.8.5",
+ "rand 0.8.6",
  "rand_xoshiro",
 ]
 
@@ -3084,7 +3084,7 @@ dependencies = [
  "object_store",
  "prost",
  "prost-build",
- "rand 0.8.5",
+ "rand 0.8.6",
  "roaring",
  "rustc_version",
  "serde",
@@ -3126,7 +3126,7 @@ dependencies = [
  "pin-project",
  "prost",
  "prost-build",
- "rand 0.8.5",
+ "rand 0.8.6",
  "shellexpand",
  "snafu",
  "tokio",
@@ -3153,7 +3153,7 @@ dependencies = [
  "log",
  "num-traits",
  "num_cpus",
- "rand 0.8.5",
+ "rand 0.8.6",
  "tokio",
  "tracing",
 ]
@@ -3187,7 +3187,7 @@ dependencies = [
  "prost",
  "prost-build",
  "prost-types",
- "rand 0.8.5",
+ "rand 0.8.6",
  "roaring",
  "serde",
  "serde_json",
@@ -3208,7 +3208,7 @@ dependencies = [
  "arrow-schema",
  "lance-arrow",
  "num-traits",
- "rand 0.8.5",
+ "rand 0.8.6",
 ]
 
 [[package]]
@@ -3705,7 +3705,7 @@ dependencies = [
  "parking_lot",
  "percent-encoding",
  "quick-xml 0.31.0",
- "rand 0.8.5",
+ "rand 0.8.6",
  "reqwest 0.11.27",
  "ring 0.17.14",
  "rustls-pemfile 2.2.0",
@@ -3991,7 +3991,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "3c80231409c20246a13fddb31776fb942c38553c51e871f8cbd687a4cfb5843d"
 dependencies = [
  "phf_shared",
- "rand 0.8.5",
+ "rand 0.8.6",
 ]
 
 [[package]]
@@ -4274,9 +4274,9 @@ checksum = "74765f6d916ee2faa39bc8e68e4f3ed8949b48cccdac59983d287a7cb71ce9c5"
 
 [[package]]
 name = "rand"
-version = "0.8.5"
+version = "0.8.6"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "34af8d1a0e25924bc5b7c43c079c942339d8f0a8b57c39049bef581b46327404"
+checksum = "5ca0ecfa931c29007047d1bc58e623ab12e5590e8c7cc53200d5202b69266d8a"
 dependencies = [
  "libc",
  "rand_chacha 0.3.1",
